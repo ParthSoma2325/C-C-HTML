@@ -1,0 +1,60 @@
+body
+{
+    font-family: Arial;
+    background-color: lightblue;
+    margin: 20px;
+}
+
+h1
+{
+    color: darkblue;
+    text-align: center;
+}
+
+h2
+{
+    color: brown;
+}
+
+a
+{
+    text-decoration: none;
+    color: red;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+img
+{
+    border: 3px solid black;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+table
+{
+    width: 80%;
+    border-collapse: collapse;
+}
+
+table, th, td
+{
+    border: 1px solid black;
+}
+
+th
+{
+    background-color: yellow;
+}
+
+th, td
+{
+    padding: 10px;
+    text-align: center;
+}
+
+input, textarea
+{
+    width: 250px;
+    padding: 5px;
+}
